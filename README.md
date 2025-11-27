@@ -109,3 +109,4 @@ npx prisma init --datasource-provider mysql
 
 ### Ejecutar el comando
 npx prisma migrate dev --name init
+# sistema-ventas-back
